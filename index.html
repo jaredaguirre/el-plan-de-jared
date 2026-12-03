@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El plan de Jared · Has sido seleccionado</title>
+<meta name="description" content="Domingo 27/12 · 18 hs. Una noche de juegos, fichas y estrategia. Solo uno se llevará el premio.">
+<meta property="og:title" content="El plan de Jared">
+<meta property="og:description" content="Has sido seleccionado. Domingo 27/12 · 18 hs.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070506;
+    --ink:#e9e4df;
+    --muted:#a59d97;
+    --silver:#c9ced4;
+    --red:#b3121f;
+    --red-glow:#ff2a3a;
+    --line:rgba(201,206,212,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:clamp(1.1rem,1rem + .4vw,1.3rem);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  /* atmósfera */
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(ellipse 60% 45% at 50% 0%,rgba(179,18,31,.28),transparent 70%),
+      radial-gradient(ellipse 50% 40% at 50% 100%,rgba(179,18,31,.18),transparent 70%);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.07;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  html{overflow-x:clip}
+  main{position:relative;z-index:1;overflow-x:clip}
+  section{padding:clamp(4rem,10vw,7rem) 1.5rem;max-width:860px;margin:0 auto;text-align:center}
+  h2{
+    font-family:"Cinzel",serif;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    font-size:clamp(1.4rem,1rem + 2vw,2.2rem);
+    background:linear-gradient(180deg,#f4f6f8 0%,#b9c0c8 50%,#7f8790 55%,#dfe3e7 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    margin-bottom:1.6rem;
+  }
+  .kicker{font-family:"Cinzel",serif;letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;color:var(--red-glow);margin-bottom:.8rem}
+  .divider{display:flex;align-items:center;gap:1rem;justify-content:center;margin:0 auto;max-width:420px;color:var(--red)}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+
+  /* portada */
+  .hero{isolation:isolate;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;max-width:none;position:relative;overflow:hidden}
+  .fog{position:absolute;inset:-20%;pointer-events:none;opacity:.35;
+    background:
+      radial-gradient(circle at 20% 60%,rgba(255,255,255,.07),transparent 40%),
+      radial-gradient(circle at 80% 40%,rgba(255,255,255,.06),transparent 45%),
+      radial-gradient(circle at 50% 80%,rgba(255,255,255,.05),transparent 40%);
+    animation:drift 22s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translate3d(4%,-3%,0) scale(1.08)}}
+  .logo{width:min(92vw,1000px);height:auto;position:relative;
+    filter:drop-shadow(0 0 28px rgba(255,42,58,.25)) drop-shadow(0 6px 12px rgba(0,0,0,.9));
+    animation:rise 1.8s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px) scale(.98);filter:blur(6px)}}
+  .selected{margin-top:2.2rem;font-family:"Cinzel",serif;letter-spacing:.4em;text-transform:uppercase;font-size:clamp(.85rem,.7rem + .6vw,1.15rem);color:var(--silver);
+    animation:rise 1.8s .6s both}
+  .selected b{color:var(--red-glow);font-weight:700}
+  .btn{
+    display:inline-block;margin-top:2.4rem;padding:1rem 2.4rem;
+    font-family:"Cinzel",serif;font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.9rem;
+    color:var(--ink);text-decoration:none;cursor:pointer;
+    background:linear-gradient(180deg,#2a0a0e,#120405);
+    border:1px solid var(--red);border-radius:2px;
+    box-shadow:0 0 0 1px rgba(0,0,0,.8) inset,0 0 24px rgba(179,18,31,.35);
+    transition:box-shadow .3s,transform .2s,border-color .3s;
+  }
+  .btn:hover,.btn:focus-visible{box-shadow:0 0 0 1px rgba(0,0,0,.8) inset,0 0 40px rgba(255,42,58,.6);border-color:var(--red-glow);transform:translateY(-1px);outline:none}
+  .hero .btn{animation:rise 1.8s 1s both}
+  .scroll-hint{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);color:var(--muted);font-size:.8rem;letter-spacing:.3em;font-family:"Cinzel",serif;opacity:.6}
+
+  /* convocatoria */
+  .letter p{margin-bottom:1.2rem}
+  .letter p:first-of-type::first-letter{font-family:"Cinzel",serif;font-size:2.4em;line-height:1;padding-right:.04em;color:var(--red-glow)}
+  .letter{text-align:left;max-width:620px;margin:0 auto;padding:0 clamp(.9rem,6vw,2.5rem)}
+  .letter .sign{text-align:right;font-style:italic;color:var(--muted);margin-top:2rem}
+
+  /* reglas */
+  .rules{list-style:none;display:grid;gap:1rem;text-align:left;counter-reset:r}
+  .rules li{
+    counter-increment:r;position:relative;padding:1.3rem 1.4rem 1.3rem 4.6rem;
+    border:1px solid var(--line);background:linear-gradient(90deg,rgba(179,18,31,.08),rgba(255,255,255,.015));
+  }
+  .rules li::before{
+    content:counter(r,upper-roman);position:absolute;left:1.2rem;top:50%;transform:translateY(-50%);
+    font-family:"Cinzel",serif;font-weight:900;font-size:1.5rem;color:var(--red-glow);width:2.4rem;text-align:center;
+  }
+  .rules strong{font-family:"Cinzel",serif;letter-spacing:.08em;font-weight:700;color:var(--silver);display:block;font-size:1.02rem}
+  .rules span{color:var(--muted)}
+  .rules li.hl{border-color:var(--red);background:radial-gradient(ellipse at 30% 50%,rgba(179,18,31,.28),rgba(179,18,31,.06) 75%);box-shadow:0 0 30px rgba(255,42,58,.22),0 0 0 1px rgba(255,42,58,.15) inset}
+  .rules li.hl::before{text-shadow:0 0 18px rgba(255,42,58,.8)}
+  .rules li.hl strong{color:var(--red-glow)}
+  .rules li.hl span{color:var(--ink)}
+
+  /* piezas de puzzle */
+  .chips{display:flex;justify-content:center;gap:1.4rem;margin:2.4rem 0 1.4rem}
+  .chip{width:58px;height:58px;position:relative;animation:float 4s ease-in-out infinite}
+  .chip:nth-child(2){animation-delay:-1.3s;transform:scale(1.2)}
+  .chip:nth-child(3){animation-delay:-2.6s}
+  @keyframes float{50%{translate:0 -8px}}
+  .chip svg{width:100%;height:100%;filter:drop-shadow(0 0 14px rgba(212,164,55,.5))}
+  .prize{
+    margin-top:2.6rem;padding:2rem 1.5rem;border:1px solid var(--red);position:relative;
+    background:radial-gradient(ellipse at center,rgba(179,18,31,.22),transparent 75%);
+  }
+  .prize .q{font-family:"Cinzel",serif;font-size:clamp(3rem,2rem + 4vw,5rem);line-height:1;color:var(--red-glow);text-shadow:0 0 30px rgba(255,42,58,.6)}
+  .prize p{margin-top:.6rem}
+
+  /* cuenta regresiva */
+  .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.4rem,2vw,1.6rem);max-width:600px;margin:0 auto}
+  .countdown .started{grid-column:1/-1}
+  .unit{min-width:0;padding:1.1rem .2rem;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+  @media (max-width:420px){.lbl{letter-spacing:.04em;font-size:.58rem}}
+  .num{font-family:"Cinzel",serif;font-weight:900;font-size:clamp(2.2rem,1.5rem + 3vw,3.8rem);line-height:1;
+    background:linear-gradient(180deg,#f4f6f8 0%,#b9c0c8 48%,#7f8790 55%,#dfe3e7 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+  .lbl{font-family:"Cinzel",serif;letter-spacing:.25em;text-transform:uppercase;font-size:.7rem;color:var(--muted);margin-top:.5rem}
+  .when{margin-top:1.6rem;color:var(--muted)}
+  .started{font-family:"Cinzel",serif;font-size:1.6rem;color:var(--red-glow)}
+
+  /* pacto */
+  .pact form{display:grid;gap:1rem;max-width:460px;margin:2rem auto 0;text-align:left}
+  .pact label{font-family:"Cinzel",serif;letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:var(--muted)}
+  .pact input[type=text]{
+    width:100%;margin-top:.4rem;padding:.9rem 1rem;font:inherit;color:var(--ink);
+    background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:2px;
+  }
+  .pact input[type=text]:focus{outline:none;border-color:var(--red-glow);box-shadow:0 0 18px rgba(255,42,58,.25)}
+  .pact .btn{width:100%;margin-top:.8rem}
+  .pact .btn[disabled]{opacity:.6;cursor:wait}
+  .msg{min-height:1.6em;text-align:center;margin-top:.6rem}
+  .msg.ok{color:var(--silver)}
+  .msg.err{color:var(--red-glow)}
+  .sealed{display:none;margin-top:2rem}
+  .sealed .seal{font-size:3rem}
+  .sealed h3{font-family:"Cinzel",serif;letter-spacing:.15em;margin:.6rem 0;color:var(--silver)}
+  .hp{position:absolute;left:-9999px}
+
+  /* cierre */
+  .closing{padding-bottom:5rem}
+  .closing .big{font-family:"Cinzel",serif;font-weight:700;font-size:clamp(1.3rem,1rem + 1.6vw,2rem);letter-spacing:.06em;color:var(--silver)}
+  .closing .big em{font-style:normal;color:var(--red-glow)}
+
+  /* humo */
+  .has-smoke{position:relative;isolation:isolate}
+  .smoke{position:absolute;inset:auto -15% 0 -15%;height:70%;pointer-events:none;z-index:-1;
+    -webkit-mask-image:linear-gradient(to top,transparent,#000 22%,#000 65%,transparent);mask-image:linear-gradient(to top,transparent,#000 22%,#000 65%,transparent)}
+  .smoke canvas{display:block;width:100%;height:100%}
+  @media (max-width:480px){
+    section{padding-left:1.1rem;padding-right:1.1rem}
+    .selected{letter-spacing:.22em}
+    .btn{padding:1rem 1.4rem;letter-spacing:.14em;font-size:.82rem}
+    h2{letter-spacing:.1em}
+    .kicker{letter-spacing:.25em}
+    .rules li{padding:1.1rem 1rem 1.1rem 3.4rem}
+    .rules li::before{left:.6rem;font-size:1.25rem}
+    .rules strong{font-size:.95rem}
+    .chips{gap:1.1rem}
+    .chip{width:50px;height:50px}
+    .countdown{gap:.35rem}
+    .lbl{letter-spacing:0;font-size:.55rem}
+    .closing .big{font-size:1.15rem;letter-spacing:.03em}
+  }
+  .closing .big{text-wrap:balance}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <!-- 1. Portada -->
+  <section class="hero">
+    <div class="fog" aria-hidden="true"></div>
+    <div class="smoke" aria-hidden="true"></div>
+    <img class="logo" src="logo.svg" alt="El plan de Jared" width="1568" height="417">
+    <p class="selected">Has sido <b>seleccionado</b></p>
+    <a class="btn" href="#convocatoria">Aceptar la invitación</a>
+    <span class="scroll-hint" aria-hidden="true">▼</span>
+  </section>
+
+  <!-- 2. La convocatoria -->
+  <section id="convocatoria" class="reveal">
+    <h2>Bienvenido al juego</h2>
+    <div class="letter">
+      <p>Este año, no celebro mi cumpleaños. <em>Lo&nbsp;juego.</em></p>
+      <p>Un grupo de elegidos cruzará la puerta de esta casa para enfrentarse en una noche de ingenio, estrategia y alianzas que pueden durar… o no. Cada juego reparte fichas. Cada ficha es poder. Y el poder, como sabrás, cambia a las personas.</p>
+      <p>Las máscaras se quedan en la entrada. Adentro solo importa una cosa: quién sabe jugar mejor.</p>
+      <p class="sign">— El anfitrión</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <!-- 3. Las reglas del juego -->
+  <section class="reveal has-smoke">
+    <div class="smoke" aria-hidden="true"></div>
+    <p class="kicker">Lee con atención</p>
+    <h2>Las reglas del juego</h2>
+    <ol class="rules">
+      <li><strong>El juego comienza el domingo 27 de diciembre a las 18 hs.</strong><span>La puntualidad también es una estrategia.</span></li>
+      <li><strong>El tablero: la casa de Jared.</strong><span>Si fuiste seleccionado, ya sabes cómo llegar.</span></li>
+      <li><strong>La noche se divide en una serie de juegos.</strong><span>De ingenio, de habilidad, de engaño. Ninguno se anuncia antes de tiempo.</span></li>
+      <li><strong>Cada juego otorga fichas.</strong><span>Las fichas dan ventajas en los juegos que siguen. Guárdalas, úsalas o negócialas: tú decides.</span></li>
+      <li class="hl"><strong>Al final, solo uno quedará en pie.</strong><span>Quien gane todos los juegos se lleva un premio increíble. Cuál es… es secreto.</span></li>
+    </ol>
+
+    <div class="chips" aria-hidden="true">
+      <div class="chip"><svg viewBox="3 3 58 58"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1b8"/><stop offset=".45" stop-color="#d4a437"/><stop offset="1" stop-color="#6e4a0c"/></linearGradient></defs><path d="M12 12H26a6 6 0 1 1 12 0H52V26a6 6 0 1 1 0 12V52H38a6 6 0 1 0-12 0H12V38a6 6 0 1 0 0-12Z" fill="url(#g1)" stroke="#fff1c2" stroke-opacity=".55"/><path d="M15 15H50" stroke="#fff" stroke-opacity=".3"/></svg></div>
+      <div class="chip"><svg viewBox="3 3 58 58"><path d="M12 12H26a6 6 0 1 1 12 0H52V26a6 6 0 1 1 0 12V52H38a6 6 0 1 0-12 0H12V38a6 6 0 1 0 0-12Z" fill="url(#g1)" stroke="#fff1c2" stroke-opacity=".55"/><path d="M15 15H50" stroke="#fff" stroke-opacity=".3"/></svg></div>
+      <div class="chip"><svg viewBox="3 3 58 58"><path d="M12 12H26a6 6 0 1 1 12 0H52V26a6 6 0 1 1 0 12V52H38a6 6 0 1 0-12 0H12V38a6 6 0 1 0 0-12Z" fill="url(#g1)" stroke="#fff1c2" stroke-opacity=".55"/><path d="M15 15H50" stroke="#fff" stroke-opacity=".3"/></svg></div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <!-- 4. Cuenta regresiva -->
+  <section class="reveal">
+    <p class="kicker">El tiempo corre</p>
+    <h2>Faltan</h2>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="unit"><div class="num" id="d">--</div><div class="lbl">Días</div></div>
+      <div class="unit"><div class="num" id="h">--</div><div class="lbl">Horas</div></div>
+      <div class="unit"><div class="num" id="m">--</div><div class="lbl">Minutos</div></div>
+      <div class="unit"><div class="num" id="s">--</div><div class="lbl">Segundos</div></div>
+    </div>
+    <p class="when">Domingo 27/12 · 18 hs</p>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <!-- 5. Firmar el pacto -->
+  <section id="pacto" class="pact reveal">
+    <p class="kicker">Confirma tu asistencia</p>
+    <h2>Firma el pacto</h2>
+    <p>Una vez firmado, no hay vuelta atrás. Deja tu nombre para ocupar tu lugar en el juego.</p>
+
+    <form id="pactForm" novalidate>
+      <div><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" autocomplete="name" required maxlength="60"></div>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" id="pactBtn">Firmo el pacto</button>
+      <p class="msg" id="pactMsg" role="status"></p>
+    </form>
+
+    <div class="sealed" id="sealed">
+      <div class="seal" aria-hidden="true">🩸</div>
+      <h3>Pacto sellado</h3>
+      <p id="sealedText">Tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18 hs.</p>
+    </div>
+  </section>
+
+  <!-- 6. Cierre -->
+  <section class="closing reveal">
+    <div class="divider" aria-hidden="true">✦</div>
+    <p class="big" style="margin-top:2.4rem">Todos comen torta.<br><em>Solo uno</em> ganará el juego.</p>
+  </section>
+</main>
+
+
+<script>
+  // Cuenta regresiva hasta el domingo 27/12/2026 a las 18:00 (hora de Argentina)
+  const target = new Date("2026-12-27T18:00:00-03:00").getTime();
+  const pad = n => String(n).padStart(2,"0");
+  const el = id => document.getElementById(id);
+  function tick(){
+    const diff = target - Date.now();
+    if(diff <= 0){
+      el("countdown").innerHTML = '<p class="started">El juego ha comenzado.</p>';
+      clearInterval(timer); return;
+    }
+    const s = Math.floor(diff/1000);
+    el("d").textContent = Math.floor(s/86400);
+    el("h").textContent = pad(Math.floor(s%86400/3600));
+    el("m").textContent = pad(Math.floor(s%3600/60));
+    el("s").textContent = pad(s%60);
+  }
+  const timer = setInterval(tick,1000); tick();
+
+  // Aparición al hacer scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+
+  // Humo: nubes suaves en canvas que suben, giran, se expanden y se disipan
+  (() => {
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const RES = .5; // media resolución: más suave y más liviano en el celular
+    const DENSITY = .2; // intensidad general del humo
+    const TAU = Math.PI*2, rnd = (a,b) => a + Math.random()*(b-a);
+    function puff(tint, alpha){
+      const c = document.createElement("canvas"); c.width = c.height = 128;
+      const g = c.getContext("2d");
+      for(let i=0;i<28;i++){
+        const ang = rnd(0,TAU), d = rnd(0,20), r = rnd(16,40);
+        const x = 64+Math.cos(ang)*d, y = 64+Math.sin(ang)*d;
+        const rg = g.createRadialGradient(x,y,0,x,y,r);
+        rg.addColorStop(0,`rgba(${tint},${alpha})`); rg.addColorStop(1,`rgba(${tint},0)`);
+        g.fillStyle = rg; g.beginPath(); g.arc(x,y,r,0,TAU); g.fill();
+      }
+      return c;
+    }
+    const grays = [puff("214,210,208",.07),puff("214,210,208",.07),puff("196,192,194",.08)];
+    const red = puff("255,52,66",.08);
+
+    const layers = [...document.querySelectorAll(".smoke")].map(box => {
+      const cv = document.createElement("canvas"); box.appendChild(cv);
+      return {box, cv, ctx:cv.getContext("2d"), ps:[], on:false, w:0, h:0};
+    });
+    function spawn(L, warm){
+      const life = rnd(16,26), s = Math.min(L.w,260)*rnd(.6,1.05);
+      return {x:rnd(0,L.w), y:L.h + s*.15, vx:rnd(-5,5), vy:-(L.h/life)*rnd(.75,1.2),
+        s, rot:rnd(0,TAU), vr:rnd(-.12,.12), ph:rnd(0,TAU), life, t:warm ? rnd(0,life) : 0,
+        img:Math.random()<.15 ? red : grays[Math.random()*3|0], a:rnd(.5,1)*DENSITY};
+    }
+    function size(L){
+      L.w = Math.max(1,Math.round(L.box.clientWidth*RES)); L.h = Math.max(1,Math.round(L.box.clientHeight*RES));
+      L.cv.width = L.w; L.cv.height = L.h;
+      const n = Math.round(Math.min(14,Math.max(7,L.w/30)));
+      L.ps = Array.from({length:n}, () => spawn(L,true));
+    }
+    function draw(L, dt){
+      const {ctx,w,h} = L; ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,w,h);
+      for(let i=0;i<L.ps.length;i++){
+        let p = L.ps[i]; p.t += dt;
+        if(p.t >= p.life) p = L.ps[i] = spawn(L,false);
+        const k = p.t/p.life, sc = p.s*(.7 + k*1.1), ang = p.rot + p.vr*p.t;
+        const x = p.x + p.vx*p.t + Math.sin(p.t*.35 + p.ph)*p.s*.12, y = p.y + p.vy*p.t;
+        ctx.globalAlpha = Math.pow(Math.sin(Math.PI*k),1.5)*p.a;
+        ctx.setTransform(Math.cos(ang),Math.sin(ang),-Math.sin(ang),Math.cos(ang),x,y);
+        ctx.drawImage(p.img,-sc/2,-sc/2,sc,sc);
+      }
+    }
+    const ro = new ResizeObserver(es => es.forEach(e => { const L = layers.find(l => l.box===e.target); size(L); draw(L,0); }));
+    const vis = new IntersectionObserver(es => es.forEach(e => { layers.find(l => l.box===e.target).on = e.isIntersecting; }));
+    layers.forEach(L => { ro.observe(L.box); vis.observe(L.box); });
+    if(reduce) return;
+    let last = performance.now();
+    requestAnimationFrame(function frame(now){
+      const dt = Math.min((now-last)/1000,.1); last = now;
+      layers.forEach(L => L.on && draw(L,dt));
+      requestAnimationFrame(frame);
+    });
+  })();
+
+  // Confirmación: se envía por correo con FormSubmit (sin backend propio)
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/jaredaguirre82@gmail.com";
+  const form = el("pactForm"), btn = el("pactBtn"), msg = el("pactMsg");
+  form.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const nombre = form.nombre.value.trim();
+    if(!nombre){ msg.className="msg err"; msg.textContent="El pacto necesita tu nombre."; return; }
+    if(form._honey.value) return;
+    btn.disabled = true; btn.textContent = "Sellando…"; msg.textContent = "";
+    try{
+      const res = await fetch(FORM_ENDPOINT, {
+        method:"POST",
+        headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body: JSON.stringify({
+          Nombre: nombre,
+          _subject: `😈 Pacto firmado: ${nombre}`,
+          _template: "table",
+          _captcha: "false"
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if(!res.ok || data.success === "false" || data.success === false) throw new Error(data.message || "error");
+      form.style.display = "none";
+      el("sealedText").textContent = `${nombre}, tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18 hs.`;
+      el("sealed").style.display = "block";
+    }catch(err){
+      btn.disabled = false; btn.textContent = "Firmo el pacto";
+      msg.className = "msg err";
+      msg.textContent = "Algo interrumpió el pacto. Inténtalo de nuevo en un momento.";
+    }
+  });
+</script>
+</body>
+</html>
