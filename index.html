@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El plan de Jared · Has sido seleccionado</title>
-<meta name="description" content="Domingo 27/12 · 18 hs. Una noche de juegos, fichas y estrategia. Solo uno se llevará el premio.">
+<meta name="description" content="Domingo 27/12 · 18:30 hs. Una noche de juegos, fichas y estrategia. Solo uno se llevará el premio.">
 <meta property="og:title" content="El plan de Jared">
-<meta property="og:description" content="Has sido seleccionado. Domingo 27/12 · 18 hs.">
+<meta property="og:description" content="Has sido seleccionado. Domingo 27/12 · 18:30 hs.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jaredaguirre.github.io/el-plan-de-jared/">
 <meta property="og:image" content="https://jaredaguirre.github.io/el-plan-de-jared/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="El plan de Jared. Has sido seleccionado. Domingo 27/12 · 18 hs">
+<meta property="og:image:alt" content="El plan de Jared. Has sido seleccionado. Domingo 27/12 · 18:30 hs">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😈</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -225,7 +225,7 @@
     <p class="kicker">Lee con atención</p>
     <h2>Las reglas del juego</h2>
     <ol class="rules">
-      <li><strong>El juego comienza el domingo 27 de diciembre a las 18 hs.</strong><span>La puntualidad también es una estrategia.</span></li>
+      <li><strong>El juego comienza el domingo 27 de diciembre a las 18:30 hs.</strong><span>La puntualidad también es una estrategia.</span></li>
       <li><strong>El tablero: la casa de Jared.</strong><span>Si fuiste seleccionado, ya sabes cómo llegar.</span></li>
       <li><strong>La noche se divide en una serie de juegos.</strong><span>De ingenio, de habilidad, de engaño. Ninguno se anuncia antes de tiempo.</span></li>
       <li><strong>Cada juego otorga fichas.</strong><span>Las fichas dan ventajas en los juegos que siguen. Guárdalas, úsalas o negócialas: tú decides.</span></li>
@@ -251,7 +251,7 @@
       <div class="unit"><div class="num" id="m">--</div><div class="lbl">Minutos</div></div>
       <div class="unit"><div class="num" id="s">--</div><div class="lbl">Segundos</div></div>
     </div>
-    <p class="when">Domingo 27/12 · 18 hs</p>
+    <p class="when">Domingo 27/12 · 18:30 hs</p>
   </section>
 
   <div class="divider" aria-hidden="true">✦</div>
@@ -272,7 +272,7 @@
     <div class="sealed" id="sealed">
       <div class="seal" aria-hidden="true">🩸</div>
       <h3>Pacto sellado</h3>
-      <p id="sealedText">Tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18 hs.</p>
+      <p id="sealedText">Tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18:30 hs.</p>
     </div>
   </section>
 
@@ -285,8 +285,8 @@
 
 
 <script>
-  // Cuenta regresiva hasta el domingo 27/12/2026 a las 18:00 (hora de Argentina)
-  const target = new Date("2026-12-27T18:00:00-03:00").getTime();
+  // Cuenta regresiva hasta el domingo 27/12/2026 a las 18:30 (hora de Argentina)
+  const target = new Date("2026-12-27T18:30:00-03:00").getTime();
   const pad = n => String(n).padStart(2,"0");
   const el = id => document.getElementById(id);
   function tick(){
@@ -391,7 +391,7 @@
       const data = await res.json().catch(() => ({}));
       if(!res.ok || data.success === "false" || data.success === false) throw new Error(data.message || "error");
       form.style.display = "none";
-      el("sealedText").textContent = `${nombre}, tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18 hs.`;
+      el("sealedText").textContent = `${nombre}, tu lugar en el juego está reservado. Nos vemos el domingo 27 a las 18:30 hs.`;
       el("sealed").style.display = "block";
     }catch(err){
       btn.disabled = false; btn.textContent = "Firmo el pacto";
